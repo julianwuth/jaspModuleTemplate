@@ -5,7 +5,8 @@ histogram <- function(jaspResults, dataset, options) {
   # Step 1: Generate random normal data
   # Use set.seed() for reproducibility, then generate data with rnorm()
   # Available options: options[["n"]], options[["mean"]], options[["sd"]]
-  # The seed is set via the SetSeed{} QML component and .setSeedJASP() (https://github.com/jasp-stats/jaspBase/blob/836023e9f57d39427fc805fb0f4bb2e48a838d56/R/common.R#L777)
+  # The seed is set via the SetSeed{} QML component and .setSeedJASP() 
+  # (https://github.com/jasp-stats/jaspBase/blob/836023e9f57d39427fc805fb0f4bb2e48a838d56/R/common.R#L777)
   .setSeedJASP(options)
   randomData <- rnorm(n = options[["n"]], mean = options[["mean"]], sd = options[["sd"]])
 
@@ -33,7 +34,8 @@ histogram <- function(jaspResults, dataset, options) {
   #   - Use ggplot2::ggplot(df, ggplot2::aes(x = x))
   #   - Add ggplot2::geom_histogram() with bins = options[["bins"]]
   #   - Add axis labels with ggplot2::xlab() and ggplot2::ylab()
-  #   - Pro tip: Use jaspGraphs::jaspHistogram() for a convenient wrapper that handles theming and overlays (see https://jasp-stats.github.io/jaspGraphs/reference/jaspHistogram.html)
+  #   - Pro tip: Use jaspGraphs::jaspHistogram() for a convenient wrapper that handles theming and overlays 
+  #     (see: https://jasp-stats.github.io/jaspGraphs/reference/jaspHistogram.html)
   p <- # TODO: your ggplot code here
 
   # TODO: Apply the JASP theme using jaspGraphs

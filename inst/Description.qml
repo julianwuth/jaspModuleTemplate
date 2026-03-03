@@ -63,4 +63,13 @@ Description
 	  qml: "Parabola.qml"
 	  requiresData: false
 	}
+
+	Analysis
+	{
+	  title: qsTr("Histogram")
+	  menu: qsTr("Histogram")
+	  func: "histogram"
+	  qml: "Histogram.qml"
+	  requiresData: false
+	}
 }
